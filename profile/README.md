@@ -1,30 +1,29 @@
-<h1 align="center">
+<h1>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xvpfoundation/xvp/main/brand/svg/lockup-on-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/xvpfoundation/xvp/main/brand/svg/lockup-on-light.svg">
-    <img alt="XVP" src="https://raw.githubusercontent.com/xvpfoundation/xvp/main/brand/png/lockup-on-light.png" width="232">
+    <img alt="XVP" src="https://raw.githubusercontent.com/xvpfoundation/xvp/main/brand/png/lockup-on-light.png" width="184">
   </picture>
 </h1>
 
-<p align="center">
-  <strong>Open source video, from one Rust engine.</strong><br>
-  Watch with the XVP player, or build it into your own app.
-</p>
+**Open source video playback for the web, mobile, desktop and TV.**
 
-<p align="center">
-  <a href="https://xvp.app/">Try it in your browser</a> ·
-  <a href="https://xvpfoundation.com/docs/">Documentation</a> ·
-  <a href="https://github.com/xvpfoundation/xvp/releases">Downloads</a> ·
-  <a href="https://github.com/xvpfoundation/xvp/blob/main/CONTRIBUTING.md">Contribute</a>
-</p>
+[XVP Foundation](https://xvpfoundation.com/about/) develops [XVP](https://github.com/xvpfoundation/xvp), a family of video players and SDKs that share one Rust engine.
 
-<div align="center">
+[**Try XVP**](https://xvpfoundation.com/) · [Downloads](https://xvpfoundation.com/downloads/) · [Documentation](https://xvpfoundation.com/docs/)
 
-| Package                                                  | Install                                                   |
-| -------------------------------------------------------- | --------------------------------------------------------- |
-| [Web SDK](https://xvpfoundation.com/docs/web/)           | `npm install --save-exact xvp-web`                        |
-| [Apple SDK](https://xvpfoundation.com/docs/apple/)       | `https://github.com/xvpfoundation/xvp` as a Swift package |
-| [Android SDK](https://xvpfoundation.com/docs/android/)   | `com.xvpfoundation.xvp:xvp-android-ui` from Maven Central |
-| [Mac player](https://xvpfoundation.com/platforms/macos/) | `brew install --cask xvpfoundation/tap/xvp`               |
+## Platforms
 
-</div>
+XVP runs in your browser and has native apps for iOS, macOS, tvOS and Android.
+
+On [Windows](https://xvpfoundation.com/platforms/windows/) and [Linux](https://xvpfoundation.com/platforms/linux/), use the [web player](https://xvp.app/). Native apps for both are on our [roadmap](https://xvpfoundation.com/platforms/roadmap/).
+
+## Build with XVP
+
+Play local files, on-demand video and live streams in your own app.
+
+[TypeScript](https://xvpfoundation.com/docs/web/) · [Swift](https://xvpfoundation.com/docs/apple/) · [Kotlin](https://xvpfoundation.com/docs/android/) · [Coding agents](https://xvpfoundation.com/docs/agents/)
+
+---
+
+[Source code](https://github.com/xvpfoundation/xvp) · [Benchmarks](https://xvpfoundation.com/benchmarks/) · [Contribute](https://github.com/xvpfoundation/xvp/blob/main/CONTRIBUTING.md)
